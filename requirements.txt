@@ -1,5 +1,11 @@
-GPU RTX 4060
-Pytorch 2.7.1+cu118
-Python 3.9.25
-DeepXDE 1.15.0
-NumPy 1.26.4
+# GPU: NVIDIA GeForce RTX 4060 Laptop GPU
+# Python: 3.11.18
+# CUDA: 12.8
+
+torch==2.11.0+cu128
+deepxde==1.15.1
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.2
+scikit-learn==1.9.1
+scikit-optimize==0.10.2
